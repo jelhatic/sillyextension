@@ -1,0 +1,12 @@
+{
+    "display_name": "Description Find & Replace",
+    "loading_order": 10,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "you",
+    "version": "1.0.0",
+    "homePage": "https://github.com/you/description-find-replace",
+    "description": "Adds a Find & Replace button next to Ext. Media in the character Description field, like VS Code's find/replace."
+}

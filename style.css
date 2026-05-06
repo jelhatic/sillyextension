@@ -1,0 +1,96 @@
+/* ── Description Find & Replace Extension ── */
+
+#dfr-widget {
+    margin-top: 6px;
+    padding: 8px 10px;
+    background: var(--black80a, rgba(0, 0, 0, 0.55));
+    border: 1px solid var(--SmartThemeBorderColor, rgba(255,255,255,0.12));
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.88rem;
+}
+
+.dfr-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: nowrap;
+}
+
+.dfr-status-row {
+    min-height: 0;
+}
+
+.dfr-icon {
+    color: var(--SmartThemeBodyColor, #ccc);
+    width: 16px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.dfr-input {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 3px 7px !important;
+    height: 26px !important;
+    font-size: 0.88rem !important;
+}
+
+.dfr-match-count {
+    color: var(--SmartThemeBodyColor, #aaa);
+    font-size: 0.78rem;
+    white-space: nowrap;
+    min-width: 60px;
+    text-align: right;
+}
+
+.dfr-btn {
+    padding: 2px 8px !important;
+    height: 26px !important;
+    font-size: 0.8rem !important;
+    white-space: nowrap;
+}
+
+.dfr-opt {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    cursor: pointer;
+    color: var(--SmartThemeBodyColor, #ccc);
+    font-size: 0.82rem;
+    white-space: nowrap;
+    padding: 2px 5px;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    transition: border-color 0.15s;
+}
+.dfr-opt:hover {
+    border-color: var(--SmartThemeBorderColor, rgba(255,255,255,0.25));
+}
+.dfr-opt input[type=checkbox] {
+    margin: 0;
+    cursor: pointer;
+}
+
+.dfr-status {
+    font-size: 0.8rem;
+    color: var(--SmartThemeEmColor, #88c);
+    padding-left: 22px;
+}
+
+/* The trigger button that appears next to Ext. Media */
+#dfr-trigger-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    transition: background 0.15s;
+}
+#dfr-trigger-btn:hover {
+    background: var(--SmartThemeBlurTintColor, rgba(255,255,255,0.08));
+}
